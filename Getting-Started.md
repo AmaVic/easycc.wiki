@@ -2,7 +2,7 @@
 
 This guide will walk you through creating your first Hyperledger Fabric network with EasyCC and deploying a chaincode.
 
-## Quick Start (5 Minutes)
+## Quick Start
 
 ```bash
 # 1. Create a workspace directory
