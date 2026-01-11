@@ -16,9 +16,7 @@ It handles:
 
 ## Quick Links
 
-- **[Installation Guide](Installation.md)**
-- **[Getting Started](Getting-Started.md)**
-- **[Command Reference](Command-Reference.md)**
-- **[Testing with ChaincoderTestr](Testing-Guide.md)**
-- **[Configuration](Configuration.md)**
-- **[Architecture](Architecture.md)**
+- **[Installation Guide](Installation)**
+- **[Getting Started](Getting-Started)**
+- **[Command Reference](Command-Reference)**
+- **[Testing with ChaincoderTestr](Testing-Guide)**
